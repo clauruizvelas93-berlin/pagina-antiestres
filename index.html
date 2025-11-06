@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rincón de Calma</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-100">
+    <body class="bg-gray-100 font-sans leading-normal tracking-normal">
+
+    <div class="container mx-auto p-4">
+
+        <header class="text-center mb-8">
+            <h1 class="text-4xl font-bold text-gray-800">Rincón de Calma</h1>
+            <p class="text-gray-600">Un espacio para encontrar tu paz interior.</p>
+        </header>
+
+        <main>
+            <div id="image-container" class="relative w-full h-96 bg-white rounded-lg shadow-lg overflow-hidden mb-8">
+                <img id="calm-image" src="https://source.unsplash.com/1600x900/?calm,nature" alt="Imagen Relajante" class="w-full h-full object-cover">
+                <div id="quote-container" class="absolute bottom-0 left-0 w-full p-4 bg-black bg-opacity-50 text-white text-center">
+                    <p id="quote-text" class="text-lg italic">"La paz viene de adentro. No la busques afuera."</p>
+                    <p id="quote-author" class="text-sm">- Buda</p>
+                </div>
+            </div>
+
+
+
+            <div class="text-center mb-8">
+                <button id="new-content-btn" class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded-full transition duration-300">
+                    Nueva Imagen y Frase
+                </button>
+            </div>
+
+            <section id="breathing-exercise" class="bg-white p-6 rounded-lg shadow-lg">
+                <h2 class="text-2xl font-bold text-gray-800 mb-4">Ejercicio de Respiración Simple</h2>
+                <p class="text-gray-600 mb-2">1. Encuentra un lugar cómodo para sentarte o acostarte.</p>
+                <p class="text-gray-600 mb-2">2. Cierra los ojos suavemente.</p>
+                <p class="text-gray-600 mb-2">3. Inhala lentamente por la nariz, contando hasta cuatro.</p>
+                <p class="text-gray-600 mb-2">4. Sostén la respiración, contando hasta siete.</p>
+                <p class="text-gray-600 mb-2">5. Exhala completamente por la boca, contando hasta ocho.</p>
+                <p class="text-gray-600">Repite este ciclo de 3 a 5 veces, concentrándote en tu respiración.</p>
+            </section>
+        </main>
+
+        <footer class="text-center mt-8 text-gray-500">
+            <p>Creado con ❤️ para tu bienestar.</p>
+        </footer>
+
+    </div>
+</body>
+    <script src="script.js"></script>
+</body>
+</html>
